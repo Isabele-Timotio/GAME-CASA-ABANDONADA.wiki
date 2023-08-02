@@ -18,7 +18,7 @@ Cena 3: Assim que ela termina a primeira fase aparece a velhinha novamente e a m
 Após esta mensagem a personagem fica aliviado e com mais vontade de terminar tudo para conseguir sair daquela casa, ele diz: 
 — Finalmente estou perto de sair deste lugar, aqueles dois deveriam estar aqui dentro! – logo após aparece a última missão para poder sair da casa: 
 <h3> FASE 2 <h3/>
-– Você chegou a última fase e está perto de se encontrar com o monstro, agora você precisará enfrentar seu medo de altura! Para isso siga até o final do corredor – disse a velhinha.
+– Você está perto da última fase e está perto de se encontrar com o monstro, agora você precisará enfrentar seu medo de altura! Para isso siga até o final do corredor – disse a velhinha.
 Logo após a personagem deve continuar andando até encontrar uma escada quebrada e cheia de teias. Todo esse ambiente está podre com diversas teias de aranha entrando apenas um vento de assobio com as tábuas rangendo ao caminhar pelo corredor. Para o jogador completar esta missão ele precisará pular a escada abaixo para superar o medo de altura da personagem.
 <p>
 <p>
@@ -26,6 +26,8 @@ Cena 4: Após completar a missão e à personagem diz:
 – Finalmente consegui... — diz em um tom de alívio e ao mesmo tempo com medo — agora vou precisar achar este monstro e aí sim vou poder sair daqui!. 
 Quando ela termina de dizer esta frase ela só consegue sentir e ouvir o barulho do vento e logo após barulhos vindo do fundo do sótão, ela sabe que é do monstro. E então aparece uma mensagem para o personagem: 
 “VOCÊ ENCONTROU! Parabéns ao conseguir completar as duas missões, agora você precisa ir até o monstro que está neste cômodo e o derrotá-lo!” – diz a velhinha contente e empolgada que a pequena Caroline vai finalmente libertar ela daquela casa. 
+
+<h3> FASE 3 <h3/>
 Ao se encontrar o monstro que seria a Barata Boss, a barata fala um oi à Caroline e pergunta: 
 — É você quem vai lutar contra mim? Uma garotinha? Hahahahaha – Caroline fica surpresa de que precisa lutar contra uma barata e até esquece o medo que tem por ela depois da provocação. Se a barata ganhar, Caroline sai correndo do sótão respira e volta para lutar novamente até conseguir ganhar, se a barata perder ela consequentemente ganha e a velhinha se despede dela dizendo: 
 — Obrigada garotinha por ter sido forte até aqui e ter derrotado esta barata asquerosa. Agora vou poder descansar em paz sabendo que aquele inseto não está mais no meu sótão, pode ir agora. – Caroline agradece e sai da casa abandonada.
