@@ -26,7 +26,7 @@ Cena 4: Após completar a missão e à personagem diz:
 – Finalmente consegui... — diz em um tom de alívio e ao mesmo tempo com medo — agora vou precisar achar este monstro e aí sim vou poder sair daqui!. 
 Quando ela termina de dizer esta frase ela só consegue sentir e ouvir o barulho do vento e logo após barulhos vindo do fundo do sótão, ela sabe que é do monstro. E então aparece uma mensagem para o personagem: 
 “VOCÊ ENCONTROU! Parabéns ao conseguir completar as duas missões, agora você precisa ir até o monstro que está neste cômodo e o derrotá-lo!” – diz a velhinha contente e empolgada que a pequena Caroline vai finalmente libertar ela daquela casa. 
-
+<p>
 <h3> FASE 3 <h3/>
 Ao se encontrar o monstro que seria a Barata Boss, a barata fala um oi à Caroline e pergunta: 
 — É você quem vai lutar contra mim? Uma garotinha? Hahahahaha – Caroline fica surpresa de que precisa lutar contra uma barata e até esquece o medo que tem por ela depois da provocação. Se a barata ganhar, Caroline sai correndo do sótão respira e volta para lutar novamente até conseguir ganhar, se a barata perder ela consequentemente ganha e a velhinha se despede dela dizendo: 
