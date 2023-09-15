@@ -16,7 +16,7 @@ Ele é semelhante a outros app como Netflix, banco digital, etc; contendo seis a
 
 <h2>°• 《Boss》 •°</h2>
 Temos aqui um imageView e dois textView para título e texto também, e os botões abaixo transparentes. 
-
+<br>
 <br>
 
 <h2>°• 《Playlist》 •°</h2>
